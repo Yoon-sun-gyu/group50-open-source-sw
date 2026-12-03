@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+yoon_sungyu/model/yolov3.weights
