@@ -21,8 +21,11 @@ yoon_sungyu/
 ├─ requirements.txt
 ├─ README.md
 ├─ image/
+│  └─ input.jpg
 ├─ model/
 └─ result/
+   ├─ result.jpg
+   └─ detections.csv
 ```
 
 ## 사용 패키지
@@ -56,6 +59,21 @@ python main.py
 result/result.jpg
 result/detections.csv
 ```
+
+## 실행 결과
+
+실제 테스트 이미지에서 다음 객체가 탐지되었습니다.
+
+| class | confidence |
+|---|---:|
+| person | 0.9558 |
+| bird | 0.4087 |
+
+전체 탐지 객체 수: **2**
+
+![Detection Result](result/result.jpg)
+
+세부 좌표와 confidence 값은 `result/detections.csv`에서 확인할 수 있습니다.
 
 ## 참고 자료
 
