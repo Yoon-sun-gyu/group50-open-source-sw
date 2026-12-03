@@ -1,0 +1,3 @@
+class,confidence,x,y,width,height
+person,0.9558,25,33,469,218
+bird,0.4087,658,2179,1825,832
