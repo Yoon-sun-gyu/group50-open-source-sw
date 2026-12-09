@@ -69,9 +69,6 @@ python seat_occupancy.py --image cafe.jpg --out result.jpg --bright 1.8
 
 빈 카페라 7석 모두 Empty로 판정했고, 서 있는 직원은 좌석과 겹치지 않아 점유로 잡히지 않았습니다.
 
-### 2) 시상식 사진
-![result_ceremony](result_ceremony.jpg)
-
 ## Limitations
 
 - 깊이 정보 없이 2D bbox의 크기와 위치로 추정하므로, 의자 바로 옆에 서 있는 사람은 여전히 오판될 수 있습니다.
