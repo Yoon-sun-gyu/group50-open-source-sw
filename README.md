@@ -11,7 +11,7 @@
 |---|---|---|
 | Yoon Sungyu | YOLOv3 Object Detection and Counting | `yoon_sungyu/` |
 | Choi Young Ju | 작성 예정 | 작성 예정 |
-| Chung Eugene | 작성 예정 | 작성 예정 |
+| Chung Eugene | Seat Occupancy Detection with YOLOv8 | 'CHUNG_EUGENE/' |
 | Keum Chanmin | 작성 예정 | 작성 예정 |
 
 각 팀원은 자신의 프로젝트를 직접 commit하여 작업 기록을 남깁니다.
