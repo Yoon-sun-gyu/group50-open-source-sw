@@ -147,5 +147,11 @@ plt.imshow(cv2.cvtColor(result, cv2.COLOR_BGR2RGB))
 plt.title(f"Ellipses: {len(detected)}, Lines: {line_count}")
 plt.axis("off")
 
+# Save detection result
+cv2.imwrite("results/detection_result.jpg", result)
+
+# Save comparison image
 plt.tight_layout()
+plt.savefig("results/comparison.png", dpi=200)
+
 plt.show()
