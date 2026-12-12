@@ -10,7 +10,7 @@
 | Member | Project | Folder |
 |---|---|---|
 | Yoon Sungyu | YOLOv3 Object Detection and Counting | `yoon_sungyu/` |
-| Choi Young Ju | 작성 예정 | 작성 예정 |
+| Choi Young Ju | Ellipse and Line Detection using OpenCV | `choi_youngju/` |
 | Chung Eugene | Seat Occupancy Detection with YOLOv8 | 'CHUNG_EUGENE/' |
 | Keum Chanmin | 작성 예정 | 작성 예정 |
 
